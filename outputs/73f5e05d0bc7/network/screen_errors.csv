@@ -1,0 +1,5 @@
+station,error
+B533,404 Client Error: Not Found for url: https://geodesy.unr.edu/gps_timeseries/IGS20/tenv3/IGS20/B533.tenv3
+B540,404 Client Error: Not Found for url: https://geodesy.unr.edu/gps_timeseries/IGS20/tenv3/IGS20/B540.tenv3
+B554,404 Client Error: Not Found for url: https://geodesy.unr.edu/gps_timeseries/IGS20/tenv3/IGS20/B554.tenv3
+B618,404 Client Error: Not Found for url: https://geodesy.unr.edu/gps_timeseries/IGS20/tenv3/IGS20/B618.tenv3

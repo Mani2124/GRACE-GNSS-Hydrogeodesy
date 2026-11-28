@@ -1,0 +1,17 @@
+streamlit>=1.40
+numpy>=1.26
+pandas>=2.2
+xarray
+netCDF4
+geopandas>=1.0
+shapely>=2.0
+rasterio
+pyproj
+requests
+pystac-client
+plotly
+folium
+streamlit-folium
+scipy
+
+gravity-toolkit>=1.2.7
